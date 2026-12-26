@@ -31,4 +31,5 @@ In this project, I analyzed a real-world online retail dataset from the UCI Mach
 - `EDA.ipynb` – Python cleaning, analysis, and charts
 - `Online_Retail_Cleaned.csv` – Cleaned dataset loaded into Power BI
 - `project(EDA).pbix` – Power BI dashboard file
-
+## Dashboard Image
+Dashboard screenshots are uploaded in this repository (`Executive.jpeg`, `Product.jpeg`, `Customer.jpeg`, `Geography.jpeg`).
