@@ -32,6 +32,12 @@ In this project, I analyzed a real-world online retail dataset from the UCI Mach
 - `Online_Retail_Cleaned.csv` – Cleaned dataset loaded into Power BI
 - `project(EDA).pbix` – Power BI dashboard file
 ## Dashboard Image
-Dashboard screenshots are uploaded in this repository (`Executive.jpeg`, `Product.jpeg`, `Customer.jpeg`, `Geography.jpeg`).
+
 ### Executive Overview
 ![Executive.jpeg](Executive.jpeg)
+###Product
+![Product.jpeg](Product.jpeg)
+### Customer
+![Customer.jpeg](Customer.jpeg)
+### Geography
+![Geography.jpeg](Geography.jpeg)
