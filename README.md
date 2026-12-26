@@ -35,7 +35,7 @@ In this project, I analyzed a real-world online retail dataset from the UCI Mach
 
 ### Executive Overview
 ![Executive.jpeg](Executive.jpeg)
-###Product
+### Product
 ![Product.jpeg](Product.jpeg)
 ### Customer
 ![Customer.jpeg](Customer.jpeg)
