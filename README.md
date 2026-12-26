@@ -33,3 +33,5 @@ In this project, I analyzed a real-world online retail dataset from the UCI Mach
 - `project(EDA).pbix` – Power BI dashboard file
 ## Dashboard Image
 Dashboard screenshots are uploaded in this repository (`Executive.jpeg`, `Product.jpeg`, `Customer.jpeg`, `Geography.jpeg`).
+### Executive Overview
+![Executive.jpeg](Executive.jpeg)
